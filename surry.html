@@ -1,0 +1,3747 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>
+        I'm Sorry, Lablab 💜
+    </title>
+
+
+    <!-- =====================================================
+         GOOGLE FONTS
+    ====================================================== -->
+
+    <link
+        rel="preconnect"
+        href="https://fonts.googleapis.com"
+    >
+
+    <link
+        rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin
+    >
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap"
+        rel="stylesheet"
+    >
+
+
+    <style>
+
+
+        /* =====================================================
+           ROOT COLORS
+        ====================================================== */
+
+        :root {
+
+            --purple:
+                #9b6cff;
+
+            --purple-dark:
+                #7650b3;
+
+            --purple-deep:
+                #68439f;
+
+            --purple-light:
+                #c9a8ff;
+
+            --lavender:
+                #eee5ff;
+
+            --lavender-light:
+                #f8f3ff;
+
+            --pink:
+                #ff9fca;
+
+            --pink-light:
+                #ffe0ef;
+
+            --white:
+                #ffffff;
+
+            --text:
+                #4c3a68;
+
+            --text-light:
+                #76698b;
+
+            --glass:
+                rgba(255,255,255,0.68);
+
+            --glass-white:
+                rgba(255,255,255,0.82);
+
+            --border:
+                rgba(255,255,255,0.9);
+
+            --purple-border:
+                rgba(139,92,246,0.18);
+
+            --shadow:
+                0 25px 70px
+                rgba(101,74,145,0.16);
+
+        }
+
+
+
+        /* =====================================================
+           RESET
+        ====================================================== */
+
+        * {
+
+            box-sizing:
+                border-box;
+
+        }
+
+
+        html {
+
+            scroll-behavior:
+                smooth;
+
+        }
+
+
+        body {
+
+            margin:
+                0;
+
+            min-height:
+                100vh;
+
+            font-family:
+                "DM Sans",
+                sans-serif;
+
+            color:
+                var(--text);
+
+            overflow-x:
+                hidden;
+
+
+            /* LIGHT VIOLET BACKGROUND */
+
+            background:
+
+                radial-gradient(
+                    circle at 10% 10%,
+                    rgba(196,156,255,0.45),
+                    transparent 28%
+                ),
+
+                radial-gradient(
+                    circle at 90% 15%,
+                    rgba(255,191,220,0.42),
+                    transparent 30%
+                ),
+
+                radial-gradient(
+                    circle at 50% 50%,
+                    rgba(210,188,255,0.25),
+                    transparent 35%
+                ),
+
+                radial-gradient(
+                    circle at 80% 90%,
+                    rgba(255,180,215,0.28),
+                    transparent 30%
+                ),
+
+                linear-gradient(
+                    135deg,
+                    #faf7ff,
+                    #eee5ff 48%,
+                    #fff3fa
+                );
+
+        }
+
+
+
+        /* =====================================================
+           SOFT BACKGROUND DOTS
+        ====================================================== */
+
+        body::before {
+
+            content:
+                "";
+
+            position:
+                fixed;
+
+            inset:
+                0;
+
+            pointer-events:
+                none;
+
+            z-index:
+                0;
+
+            opacity:
+                .5;
+
+            background-image:
+
+                radial-gradient(
+                    circle,
+                    rgba(137,100,205,.18)
+                    1px,
+                    transparent 1.5px
+                ),
+
+                radial-gradient(
+                    circle,
+                    rgba(255,151,198,.15)
+                    1px,
+                    transparent 1.5px
+                );
+
+            background-size:
+                90px 90px,
+                150px 150px;
+
+            background-position:
+                20px 20px,
+                80px 60px;
+
+        }
+
+
+
+        /* =====================================================
+           GLOWING LIGHTS
+        ====================================================== */
+
+        .glow-orb {
+
+            position:
+                fixed;
+
+            width:
+                250px;
+
+            height:
+                250px;
+
+            border-radius:
+                50%;
+
+            pointer-events:
+                none;
+
+            filter:
+                blur(70px);
+
+            opacity:
+                .25;
+
+            z-index:
+                0;
+
+            animation:
+                orbFloat 8s ease-in-out infinite alternate;
+
+        }
+
+
+        .orb-one {
+
+            background:
+                #c49cff;
+
+            top:
+                15%;
+
+            left:
+                -100px;
+
+        }
+
+
+        .orb-two {
+
+            background:
+                #ffb5d7;
+
+            bottom:
+                10%;
+
+            right:
+                -100px;
+
+            animation-delay:
+                2s;
+
+        }
+
+
+        .orb-three {
+
+            background:
+                #b69cff;
+
+            top:
+                55%;
+
+            left:
+                50%;
+
+            width:
+                180px;
+
+            height:
+                180px;
+
+            animation-delay:
+                4s;
+
+        }
+
+
+        @keyframes orbFloat {
+
+            0% {
+
+                transform:
+                    translate(
+                        0,
+                        0
+                    )
+                    scale(1);
+
+            }
+
+            100% {
+
+                transform:
+                    translate(
+                        30px,
+                        -40px
+                    )
+                    scale(1.15);
+
+            }
+
+        }
+
+
+
+        /* =====================================================
+           FLOATING HEART CONTAINER
+        ====================================================== */
+
+        #hearts {
+
+            position:
+                fixed;
+
+            inset:
+                0;
+
+            overflow:
+                hidden;
+
+            pointer-events:
+                none;
+
+            z-index:
+                20;
+
+        }
+
+
+        .heart {
+
+            position:
+                absolute;
+
+            bottom:
+                -60px;
+
+            color:
+                #a879ff;
+
+            opacity:
+                .55;
+
+            animation:
+                floatHeart linear forwards;
+
+            text-shadow:
+
+                0 0 8px
+                rgba(155,108,255,.3),
+
+                0 0 20px
+                rgba(255,159,202,.2);
+
+        }
+
+
+        @keyframes floatHeart {
+
+            0% {
+
+                transform:
+                    translateY(0)
+                    rotate(0deg)
+                    scale(.7);
+
+                opacity:
+                    0;
+
+            }
+
+            15% {
+
+                opacity:
+                    .65;
+
+            }
+
+            50% {
+
+                transform:
+                    translateY(-50vh)
+                    rotate(12deg)
+                    scale(1);
+
+            }
+
+            100% {
+
+                transform:
+                    translateY(-115vh)
+                    rotate(30deg)
+                    scale(1.3);
+
+                opacity:
+                    0;
+
+            }
+
+        }
+
+
+
+        /* =====================================================
+           SOFT GLOW TEXT
+        ====================================================== */
+
+        .soft-glow {
+
+            animation:
+                softTextGlow 3s ease-in-out infinite;
+
+        }
+
+
+        @keyframes softTextGlow {
+
+            0%,
+            100% {
+
+                text-shadow:
+                    0 0 5px
+                    rgba(155,108,255,.05);
+
+            }
+
+            50% {
+
+                text-shadow:
+
+                    0 0 10px
+                    rgba(155,108,255,.22),
+
+                    0 0 25px
+                    rgba(255,159,202,.12);
+
+            }
+
+        }
+
+
+
+        /* =====================================================
+           MAIN CONTAINER
+        ====================================================== */
+
+        .wrap {
+
+            position:
+                relative;
+
+            z-index:
+                5;
+
+            width:
+                min(1080px,92%);
+
+            margin:
+                auto;
+
+        }
+
+
+
+        /* =====================================================
+           HERO
+        ====================================================== */
+
+        .hero {
+
+            min-height:
+                100vh;
+
+            display:
+                grid;
+
+            place-items:
+                center;
+
+            text-align:
+                center;
+
+            padding:
+                50px 0;
+
+        }
+
+
+        .badge {
+
+            display:
+                inline-block;
+
+            padding:
+                10px 18px;
+
+            border-radius:
+                999px;
+
+            background:
+                rgba(255,255,255,.72);
+
+            border:
+                1px solid
+                var(--purple-border);
+
+            color:
+                #7653ad;
+
+            font-size:
+                .72rem;
+
+            font-weight:
+                700;
+
+            letter-spacing:
+                .15em;
+
+            text-transform:
+                uppercase;
+
+            box-shadow:
+
+                0 10px 30px
+                rgba(100,70,150,.08);
+
+            backdrop-filter:
+                blur(12px);
+
+            animation:
+                badgeGlow 3s
+                ease-in-out infinite;
+
+        }
+
+
+        @keyframes badgeGlow {
+
+            0%,
+            100% {
+
+                box-shadow:
+                    0 10px 30px
+                    rgba(100,70,150,.08);
+
+            }
+
+            50% {
+
+                box-shadow:
+
+                    0 10px 35px
+                    rgba(155,108,255,.22),
+
+                    0 0 30px
+                    rgba(255,159,202,.12);
+
+            }
+
+        }
+
+
+
+        /* =====================================================
+           MAIN TITLE
+        ====================================================== */
+
+        h1 {
+
+            margin:
+                25px 0 0;
+
+            font-family:
+                "Caveat",
+                cursive;
+
+            font-size:
+                clamp(
+                    5rem,
+                    14vw,
+                    9.5rem
+                );
+
+            line-height:
+                .75;
+
+            color:
+                var(--purple-dark);
+
+            letter-spacing:
+                -.04em;
+
+            animation:
+                titleGlow 4s
+                ease-in-out infinite;
+
+        }
+
+
+        h1 span {
+
+            display:
+                block;
+
+            color:
+                #9a68ed;
+
+        }
+
+
+        @keyframes titleGlow {
+
+            0%,
+            100% {
+
+                filter:
+                    drop-shadow(
+                        0 5px 8px
+                        rgba(155,108,255,.05)
+                    );
+
+            }
+
+            50% {
+
+                filter:
+                    drop-shadow(
+                        0 5px 20px
+                        rgba(155,108,255,.25)
+                    );
+
+            }
+
+        }
+
+
+
+        /* =====================================================
+           HERO TEXT
+        ====================================================== */
+
+        .hero-text {
+
+            width:
+                min(680px,100%);
+
+            margin:
+                30px auto 0;
+
+            color:
+                var(--text-light);
+
+            font-size:
+                1.08rem;
+
+            line-height:
+                1.8;
+
+        }
+
+
+        .hero-text strong {
+
+            color:
+                #8257c4;
+
+        }
+
+
+
+        /* =====================================================
+           DUDU MINI
+        ====================================================== */
+
+        .dudu-mini {
+
+            width:
+                130px;
+
+            height:
+                130px;
+
+            object-fit:
+                cover;
+
+            border-radius:
+                50%;
+
+            margin:
+                35px auto 0;
+
+            display:
+                block;
+
+            border:
+                7px solid
+                rgba(255,255,255,.9);
+
+            box-shadow:
+
+                0 15px 40px
+                rgba(116,80,179,.15),
+
+                0 0 30px
+                rgba(155,108,255,.14);
+
+            animation:
+
+                duduFloat 3s
+                ease-in-out infinite,
+
+                imageGlow 4s
+                ease-in-out infinite;
+
+        }
+
+
+        @keyframes duduFloat {
+
+            0%,
+            100% {
+
+                transform:
+                    translateY(0);
+
+            }
+
+            50% {
+
+                transform:
+                    translateY(-10px);
+
+            }
+
+        }
+
+
+        @keyframes imageGlow {
+
+            0%,
+            100% {
+
+                box-shadow:
+
+                    0 15px 40px
+                    rgba(116,80,179,.15),
+
+                    0 0 20px
+                    rgba(155,108,255,.08);
+
+            }
+
+            50% {
+
+                box-shadow:
+
+                    0 15px 45px
+                    rgba(116,80,179,.20),
+
+                    0 0 40px
+                    rgba(155,108,255,.25);
+
+            }
+
+        }
+
+
+
+        /* =====================================================
+           SCROLL INDICATOR
+        ====================================================== */
+
+        .scroll {
+
+            display:
+                inline-flex;
+
+            flex-direction:
+                column;
+
+            align-items:
+                center;
+
+            gap:
+                8px;
+
+            margin-top:
+                40px;
+
+            color:
+                #8a63be;
+
+            text-decoration:
+                none;
+
+            font-size:
+                .75rem;
+
+            letter-spacing:
+                .15em;
+
+            text-transform:
+                uppercase;
+
+        }
+
+
+        .mouse {
+
+            width:
+                24px;
+
+            height:
+                38px;
+
+            border:
+                2px solid
+                #9d78cf;
+
+            border-radius:
+                20px;
+
+            position:
+                relative;
+
+        }
+
+
+        .mouse::after {
+
+            content:
+                "";
+
+            position:
+                absolute;
+
+            width:
+                4px;
+
+            height:
+                7px;
+
+            border-radius:
+                10px;
+
+            background:
+                #9d78cf;
+
+            left:
+                8px;
+
+            top:
+                7px;
+
+            animation:
+                mouseWheel 1.4s infinite;
+
+        }
+
+
+        @keyframes mouseWheel {
+
+            from {
+
+                transform:
+                    translateY(0);
+
+                opacity:
+                    1;
+
+            }
+
+            to {
+
+                transform:
+                    translateY(12px);
+
+                opacity:
+                    0;
+
+            }
+
+        }
+
+
+
+        /* =====================================================
+           SECTION
+        ====================================================== */
+
+        section {
+
+            padding:
+                45px 0;
+
+        }
+
+
+
+        /* =====================================================
+           GENERAL GLASS CARD
+        ====================================================== */
+
+        .card {
+
+            background:
+
+                linear-gradient(
+                    135deg,
+                    rgba(255,255,255,.82),
+                    rgba(247,240,255,.68)
+                );
+
+            border:
+                1px solid
+                rgba(255,255,255,.95);
+
+            border-radius:
+                30px;
+
+            box-shadow:
+
+                var(--shadow),
+
+                0 0 0
+                rgba(155,108,255,0);
+
+            backdrop-filter:
+                blur(20px);
+
+            -webkit-backdrop-filter:
+                blur(20px);
+
+            transition:
+                transform .4s ease,
+                box-shadow .4s ease;
+
+        }
+
+
+        .card:hover {
+
+            transform:
+                translateY(-4px);
+
+            box-shadow:
+
+                0 30px 80px
+                rgba(101,74,145,.18),
+
+                0 0 45px
+                rgba(155,108,255,.08);
+
+        }
+
+
+
+        /* =====================================================
+           DUDU CARD
+        ====================================================== */
+
+        .dudu-card {
+
+            padding:
+                28px;
+
+            animation:
+                cardGlow 5s
+                ease-in-out infinite;
+
+        }
+
+
+        @keyframes cardGlow {
+
+            0%,
+            100% {
+
+                box-shadow:
+
+                    0 25px 70px
+                    rgba(101,74,145,.13),
+
+                    0 0 20px
+                    rgba(155,108,255,.04);
+
+            }
+
+            50% {
+
+                box-shadow:
+
+                    0 25px 70px
+                    rgba(101,74,145,.17),
+
+                    0 0 45px
+                    rgba(155,108,255,.12);
+
+            }
+
+        }
+
+
+
+        .dudu-title {
+
+            text-align:
+                center;
+
+            font-family:
+                "Caveat",
+                cursive;
+
+            font-size:
+                3.2rem;
+
+            color:
+                #8257c4;
+
+            margin:
+                0 0 22px;
+
+        }
+
+
+
+        /* =====================================================
+           DUDU GRID
+        ====================================================== */
+
+        .dudu-grid {
+
+            display:
+                grid;
+
+            grid-template-columns:
+                1fr 1fr;
+
+            gap:
+                22px;
+
+        }
+
+
+
+        /* =====================================================
+           DUDU IMAGE
+        ====================================================== */
+
+        .dudu-photo {
+
+            width:
+                100%;
+
+            height:
+                440px;
+
+            object-fit:
+                cover;
+
+            border-radius:
+                24px;
+
+            border:
+                5px solid
+                white;
+
+            box-shadow:
+
+                0 15px 40px
+                rgba(107,78,151,.12),
+
+                0 0 25px
+                rgba(155,108,255,.08);
+
+            transition:
+                transform .5s ease,
+                box-shadow .5s ease;
+
+        }
+
+
+        .dudu-photo:hover {
+
+            transform:
+                scale(1.015);
+
+            box-shadow:
+
+                0 20px 50px
+                rgba(107,78,151,.16),
+
+                0 0 40px
+                rgba(155,108,255,.15);
+
+        }
+
+
+        .dudu-caption {
+
+            text-align:
+                center;
+
+            margin:
+                15px 0 0;
+
+            font-family:
+                "Caveat",
+                cursive;
+
+            color:
+                #8759c2;
+
+            font-size:
+                2rem;
+
+        }
+
+
+
+        /* =====================================================
+           SORRY BUBBLE
+        ====================================================== */
+
+        .sorry-bubble {
+
+            position:
+                relative;
+
+            align-self:
+                center;
+
+            padding:
+                42px 30px;
+
+            border-radius:
+                26px;
+
+            background:
+
+                linear-gradient(
+                    145deg,
+                    rgba(247,239,255,.9),
+                    rgba(255,245,250,.82)
+                );
+
+            border:
+                1px solid
+                rgba(255,255,255,.95);
+
+            box-shadow:
+
+                0 15px 40px
+                rgba(125,86,173,.08),
+
+                inset 0 0 30px
+                rgba(255,255,255,.45);
+
+            text-align:
+                center;
+
+            animation:
+                bubbleGlow 4s
+                ease-in-out infinite;
+
+        }
+
+
+        @keyframes bubbleGlow {
+
+            0%,
+            100% {
+
+                box-shadow:
+
+                    0 15px 40px
+                    rgba(125,86,173,.08),
+
+                    0 0 20px
+                    rgba(155,108,255,.04);
+
+            }
+
+            50% {
+
+                box-shadow:
+
+                    0 15px 45px
+                    rgba(125,86,173,.12),
+
+                    0 0 35px
+                    rgba(155,108,255,.13);
+
+            }
+
+        }
+
+
+        .sorry-bubble::before {
+
+            content:
+                "";
+
+            position:
+                absolute;
+
+            left:
+                -14px;
+
+            top:
+                50%;
+
+            width:
+                28px;
+
+            height:
+                28px;
+
+            background:
+                #f8f0ff;
+
+            transform:
+                translateY(-50%)
+                rotate(45deg);
+
+            border-left:
+                1px solid
+                rgba(255,255,255,.9);
+
+            border-bottom:
+                1px solid
+                rgba(255,255,255,.9);
+
+        }
+
+
+        .sorry-bubble .emoji {
+
+            font-size:
+                3rem;
+
+            animation:
+                emojiFloat 2.5s
+                ease-in-out infinite;
+
+        }
+
+
+        @keyframes emojiFloat {
+
+            0%,
+            100% {
+
+                transform:
+                    translateY(0);
+
+            }
+
+            50% {
+
+                transform:
+                    translateY(-7px);
+
+            }
+
+        }
+
+
+        .sorry-bubble h3 {
+
+            margin:
+                8px 0;
+
+            font-family:
+                "Caveat",
+                cursive;
+
+            font-size:
+                3.4rem;
+
+            color:
+                #8a59c8;
+
+        }
+
+
+        .sorry-bubble p {
+
+            color:
+                var(--text-light);
+
+            line-height:
+                1.8;
+
+        }
+
+
+
+        /* =====================================================
+           MUSIC PLAYER
+        ====================================================== */
+
+        .player {
+
+            padding:
+                30px;
+
+            display:
+                grid;
+
+            grid-template-columns:
+                180px 1fr;
+
+            gap:
+                30px;
+
+            align-items:
+                center;
+
+            animation:
+                musicGlow 5s
+                ease-in-out infinite;
+
+        }
+
+
+        @keyframes musicGlow {
+
+            0%,
+            100% {
+
+                box-shadow:
+                    0 25px 70px
+                    rgba(101,74,145,.13);
+
+            }
+
+            50% {
+
+                box-shadow:
+
+                    0 25px 70px
+                    rgba(101,74,145,.16),
+
+                    0 0 40px
+                    rgba(155,108,255,.10);
+
+            }
+
+        }
+
+
+        /* =====================================================
+           ALBUM COVER
+        ====================================================== */
+
+        .cover {
+
+            width:
+                180px;
+
+            aspect-ratio:
+                1;
+
+            border-radius:
+                24px;
+
+            display:
+                grid;
+
+            place-items:
+                center;
+
+            position:
+                relative;
+
+            overflow:
+                hidden;
+
+            background:
+
+                linear-gradient(
+                    145deg,
+                    #dcc8ff,
+                    #9b6cff
+                );
+
+            box-shadow:
+
+                0 15px 40px
+                rgba(117,78,180,.20),
+
+                0 0 30px
+                rgba(155,108,255,.15);
+
+            animation:
+                coverGlow 4s
+                ease-in-out infinite;
+
+        }
+
+
+        @keyframes coverGlow {
+
+            0%,
+            100% {
+
+                box-shadow:
+
+                    0 15px 40px
+                    rgba(117,78,180,.20),
+
+                    0 0 20px
+                    rgba(155,108,255,.08);
+
+            }
+
+            50% {
+
+                box-shadow:
+
+                    0 15px 45px
+                    rgba(117,78,180,.25),
+
+                    0 0 40px
+                    rgba(155,108,255,.20);
+
+            }
+
+        }
+
+
+        .cover::before {
+
+            content:
+                "♡";
+
+            font-family:
+                "Caveat",
+                cursive;
+
+            font-size:
+                7rem;
+
+            color:
+                white;
+
+            animation:
+                heartPulse 2s
+                ease-in-out infinite;
+
+        }
+
+
+        @keyframes heartPulse {
+
+            0%,
+            100% {
+
+                transform:
+                    scale(1);
+
+            }
+
+            50% {
+
+                transform:
+                    scale(1.08);
+
+            }
+
+        }
+
+
+        .cover small {
+
+            position:
+                absolute;
+
+            bottom:
+                14px;
+
+            font-size:
+                .6rem;
+
+            font-weight:
+                700;
+
+            letter-spacing:
+                .15em;
+
+            color:
+                white;
+
+        }
+
+
+
+        /* =====================================================
+           MUSIC TEXT
+        ====================================================== */
+
+        .now {
+
+            color:
+                #9164c8;
+
+            font-size:
+                .7rem;
+
+            font-weight:
+                700;
+
+            letter-spacing:
+                .18em;
+
+            text-transform:
+                uppercase;
+
+        }
+
+
+        .track-title {
+
+            margin:
+                7px 0 3px;
+
+            font-size:
+                2rem;
+
+            font-weight:
+                700;
+
+            color:
+                #594477;
+
+        }
+
+
+        .artist {
+
+            color:
+                var(--text-light);
+
+            margin-bottom:
+                18px;
+
+        }
+
+
+
+        /* =====================================================
+           AUDIO
+        ====================================================== */
+
+        audio {
+
+            display:
+                none;
+
+        }
+
+
+
+        /* =====================================================
+           PROGRESS BAR
+        ====================================================== */
+
+        .progress {
+
+            height:
+                7px;
+
+            border-radius:
+                99px;
+
+            background:
+                #e5d9f3;
+
+            cursor:
+                pointer;
+
+            overflow:
+                hidden;
+
+        }
+
+
+        .progress-bar {
+
+            width:
+                0;
+
+            height:
+                100%;
+
+            background:
+
+                linear-gradient(
+                    90deg,
+                    #9562e8,
+                    #ef9fc5
+                );
+
+            border-radius:
+                99px;
+
+            box-shadow:
+
+                0 0 12px
+                rgba(155,108,255,.35);
+
+            transition:
+                width .1s linear;
+
+        }
+
+
+        .times {
+
+            display:
+                flex;
+
+            justify-content:
+                space-between;
+
+            color:
+                #998ba8;
+
+            font-size:
+                .7rem;
+
+            margin-top:
+                7px;
+
+        }
+
+
+
+        /* =====================================================
+           MUSIC CONTROLS
+        ====================================================== */
+
+        .controls {
+
+            display:
+                flex;
+
+            justify-content:
+                center;
+
+            align-items:
+                center;
+
+            gap:
+                15px;
+
+            margin-top:
+                15px;
+
+        }
+
+
+        .control {
+
+            border:
+                0;
+
+            background:
+                transparent;
+
+            color:
+                #76549d;
+
+            font-size:
+                1.1rem;
+
+            cursor:
+                pointer;
+
+            width:
+                43px;
+
+            height:
+                43px;
+
+            border-radius:
+                50%;
+
+            transition:
+                .25s ease;
+
+        }
+
+
+        .control:hover {
+
+            background:
+                #eee4ff;
+
+            transform:
+                scale(1.08);
+
+        }
+
+
+        .play {
+
+            width:
+                58px;
+
+            height:
+                58px;
+
+            background:
+                #a16cf1;
+
+            color:
+                white;
+
+            box-shadow:
+
+                0 10px 25px
+                rgba(145,95,225,.25),
+
+                0 0 20px
+                rgba(155,108,255,.15);
+
+        }
+
+
+        .play:hover {
+
+            background:
+                #8f5de0;
+
+        }
+
+
+
+        /* =====================================================
+           PLAYLIST
+        ====================================================== */
+
+        .playlist {
+
+            margin-top:
+                23px;
+
+            border-top:
+                1px solid
+                #e6d9f1;
+
+            padding-top:
+                16px;
+
+        }
+
+
+        .playlist-label {
+
+            color:
+                #9163c8;
+
+            font-size:
+                .7rem;
+
+            font-weight:
+                700;
+
+            letter-spacing:
+                .17em;
+
+            text-transform:
+                uppercase;
+
+            margin-bottom:
+                8px;
+
+        }
+
+
+        .song {
+
+            width:
+                100%;
+
+            display:
+                grid;
+
+            grid-template-columns:
+                30px 1fr 30px;
+
+            gap:
+                10px;
+
+            align-items:
+                center;
+
+            border:
+                0;
+
+            background:
+                transparent;
+
+            color:
+                #5b486e;
+
+            padding:
+                11px 10px;
+
+            border-radius:
+                12px;
+
+            text-align:
+                left;
+
+            cursor:
+                pointer;
+
+            font:
+                inherit;
+
+            transition:
+                .25s ease;
+
+        }
+
+
+        .song:hover,
+        .song.active {
+
+            background:
+                #f0e7ff;
+
+            transform:
+                translateX(3px);
+
+        }
+
+
+        .song-num {
+
+            color:
+                #a18eaf;
+
+            font-size:
+                .78rem;
+
+        }
+
+
+        .song-heart {
+
+            color:
+                #a56ee8;
+
+            font-size:
+                1.1rem;
+
+        }
+
+
+
+        /* =====================================================
+           💌 APOLOGY LETTER GLASS CARD
+        ====================================================== */
+
+        .letter-wrapper {
+
+            position:
+                relative;
+
+        }
+
+
+        /* OUTER GLOW */
+
+        .letter-wrapper::before {
+
+            content:
+                "";
+
+            position:
+                absolute;
+
+            inset:
+                -8px;
+
+            border-radius:
+                38px;
+
+            background:
+
+                linear-gradient(
+                    135deg,
+                    rgba(185,145,255,.35),
+                    rgba(255,159,202,.28),
+                    rgba(185,145,255,.35)
+                );
+
+            filter:
+                blur(20px);
+
+            opacity:
+                .55;
+
+            z-index:
+                -1;
+
+            animation:
+                letterGlow 4s
+                ease-in-out infinite;
+
+        }
+
+
+        @keyframes letterGlow {
+
+            0%,
+            100% {
+
+                opacity:
+                    .35;
+
+                transform:
+                    scale(.99);
+
+            }
+
+            50% {
+
+                opacity:
+                    .75;
+
+                transform:
+                    scale(1.01);
+
+            }
+
+        }
+
+
+        /* ACTUAL GLASS LETTER */
+
+        .letter {
+
+            position:
+                relative;
+
+            padding:
+                clamp(
+                    35px,
+                    6vw,
+                    75px
+                );
+
+            text-align:
+                center;
+
+            overflow:
+                hidden;
+
+
+            /* WHITE / LAVENDER GLASS */
+
+            background:
+
+                linear-gradient(
+                    135deg,
+                    rgba(255,255,255,.90),
+                    rgba(249,244,255,.82),
+                    rgba(255,248,252,.88)
+                );
+
+
+            border:
+                1px solid
+                rgba(255,255,255,.98);
+
+
+            backdrop-filter:
+                blur(25px);
+
+            -webkit-backdrop-filter:
+                blur(25px);
+
+
+            box-shadow:
+
+                0 30px 90px
+                rgba(101,74,145,.17),
+
+                inset 0 1px 0
+                rgba(255,255,255,.95),
+
+                0 0 45px
+                rgba(155,108,255,.10);
+
+
+            animation:
+                letterCardGlow 5s
+                ease-in-out infinite;
+
+        }
+
+
+        @keyframes letterCardGlow {
+
+            0%,
+            100% {
+
+                box-shadow:
+
+                    0 30px 90px
+                    rgba(101,74,145,.14),
+
+                    inset 0 1px 0
+                    rgba(255,255,255,.95),
+
+                    0 0 30px
+                    rgba(155,108,255,.06);
+
+            }
+
+            50% {
+
+                box-shadow:
+
+                    0 30px 90px
+                    rgba(101,74,145,.18),
+
+                    inset 0 1px 0
+                    rgba(255,255,255,1),
+
+                    0 0 60px
+                    rgba(155,108,255,.16);
+
+            }
+
+        }
+
+
+
+        /* =====================================================
+           DECORATIVE LETTER HEARTS
+        ====================================================== */
+
+        .letter::before {
+
+            content:
+                "♡";
+
+            position:
+                absolute;
+
+            left:
+                -65px;
+
+            top:
+                -100px;
+
+            font-family:
+                "Caveat",
+                cursive;
+
+            font-size:
+                16rem;
+
+            color:
+                rgba(155,108,255,.07);
+
+            pointer-events:
+                none;
+
+            animation:
+                decorativeFloat 5s
+                ease-in-out infinite;
+
+        }
+
+
+        .letter::after {
+
+            content:
+                "♡";
+
+            position:
+                absolute;
+
+            right:
+                -65px;
+
+            bottom:
+                -120px;
+
+            font-family:
+                "Caveat",
+                cursive;
+
+            font-size:
+                16rem;
+
+            color:
+                rgba(255,159,202,.08);
+
+            pointer-events:
+                none;
+
+            animation:
+                decorativeFloat 6s
+                ease-in-out infinite reverse;
+
+        }
+
+
+        @keyframes decorativeFloat {
+
+            0%,
+            100% {
+
+                transform:
+                    rotate(-5deg)
+                    translateY(0);
+
+            }
+
+            50% {
+
+                transform:
+                    rotate(5deg)
+                    translateY(-12px);
+
+            }
+
+        }
+
+
+
+        /* =====================================================
+           LETTER HEADER
+        ====================================================== */
+
+        .letter h2 {
+
+            position:
+                relative;
+
+            z-index:
+                2;
+
+            font-family:
+                "Caveat",
+                cursive;
+
+            color:
+                #8156bc;
+
+            font-size:
+                clamp(
+                    2.8rem,
+                    6vw,
+                    4.5rem
+                );
+
+            margin:
+                0 0 30px;
+
+            animation:
+                softTextGlow 4s
+                ease-in-out infinite;
+
+        }
+
+
+        .letter h2::after {
+
+            content:
+                "";
+
+            display:
+                block;
+
+            width:
+                100px;
+
+            height:
+                3px;
+
+            margin:
+                10px auto 0;
+
+            border-radius:
+                10px;
+
+            background:
+
+                linear-gradient(
+                    90deg,
+                    #9b6cff,
+                    #ff9fca
+                );
+
+            box-shadow:
+
+                0 0 12px
+                rgba(155,108,255,.25);
+
+        }
+
+
+
+        /* =====================================================
+           LETTER BODY
+        ====================================================== */
+
+        .letter p {
+
+            position:
+                relative;
+
+            z-index:
+                2;
+
+            max-width:
+                850px;
+
+            margin:
+                auto;
+
+            color:
+                #625573;
+
+            font-size:
+                clamp(
+                    1rem,
+                    2vw,
+                    1.08rem
+                );
+
+            line-height:
+                2;
+
+            text-align:
+                left;
+
+        }
+
+
+        .letter p strong {
+
+            color:
+                #8a5bc6;
+
+            text-shadow:
+
+                0 0 8px
+                rgba(155,108,255,.12);
+
+        }
+
+
+
+        /* =====================================================
+           LETTER SIGNATURE
+        ====================================================== */
+
+        .signature {
+
+            position:
+                relative;
+
+            z-index:
+                2;
+
+            font-family:
+                "Caveat",
+                cursive;
+
+            color:
+                #a064d8;
+
+            font-size:
+                2.2rem;
+
+            margin-top:
+                35px;
+
+            animation:
+                signatureGlow 3s
+                ease-in-out infinite;
+
+        }
+
+
+        @keyframes signatureGlow {
+
+            0%,
+            100% {
+
+                text-shadow:
+                    0 0 5px
+                    rgba(160,100,216,.05);
+
+            }
+
+            50% {
+
+                text-shadow:
+
+                    0 0 10px
+                    rgba(160,100,216,.25),
+
+                    0 0 20px
+                    rgba(255,159,202,.12);
+
+            }
+
+        }
+
+
+
+        /* =====================================================
+           SECOND DUDU
+        ====================================================== */
+
+        .second-dudu {
+
+            max-width:
+                650px;
+
+            margin:
+                auto;
+
+            text-align:
+                center;
+
+        }
+
+
+        .second-dudu img {
+
+            width:
+                100%;
+
+            height:
+                auto;
+
+            display:
+                block;
+
+            border-radius:
+                26px;
+
+            border:
+                6px solid
+                white;
+
+            box-shadow:
+
+                0 20px 50px
+                rgba(110,75,155,.15),
+
+                0 0 30px
+                rgba(155,108,255,.08);
+
+            animation:
+                secondImageGlow 5s
+                ease-in-out infinite;
+
+        }
+
+
+        @keyframes secondImageGlow {
+
+            0%,
+            100% {
+
+                box-shadow:
+
+                    0 20px 50px
+                    rgba(110,75,155,.15),
+
+                    0 0 20px
+                    rgba(155,108,255,.06);
+
+            }
+
+            50% {
+
+                box-shadow:
+
+                    0 20px 55px
+                    rgba(110,75,155,.20),
+
+                    0 0 45px
+                    rgba(155,108,255,.16);
+
+            }
+
+        }
+
+
+
+        /* =====================================================
+           ENDING
+        ====================================================== */
+
+        .ending {
+
+            text-align:
+                center;
+
+            padding:
+                70px 0 100px;
+
+        }
+
+
+        .big-heart {
+
+            font-size:
+                4.5rem;
+
+            color:
+                #a06be9;
+
+            animation:
+                bigHeartBeat 1.4s
+                infinite;
+
+            filter:
+                drop-shadow(
+                    0 0 12px
+                    rgba(155,108,255,.25)
+                );
+
+        }
+
+
+        @keyframes bigHeartBeat {
+
+            0%,
+            100% {
+
+                transform:
+                    scale(1);
+
+            }
+
+            15% {
+
+                transform:
+                    scale(1.18);
+
+            }
+
+            30% {
+
+                transform:
+                    scale(1);
+
+            }
+
+            45% {
+
+                transform:
+                    scale(1.08);
+
+            }
+
+            60% {
+
+                transform:
+                    scale(1);
+
+            }
+
+        }
+
+
+        .ending h3 {
+
+            font-family:
+                "Caveat",
+                cursive;
+
+            font-size:
+                clamp(
+                    3rem,
+                    7vw,
+                    5rem
+                );
+
+            color:
+                #8154ba;
+
+            margin:
+                5px 0;
+
+        }
+
+
+        .ending p {
+
+            color:
+                var(--text-light);
+
+            font-size:
+                1rem;
+
+        }
+
+
+
+        /* =====================================================
+           FOOTER
+        ====================================================== */
+
+        footer {
+
+            text-align:
+                center;
+
+            color:
+                #a292ae;
+
+            font-size:
+                .75rem;
+
+            padding-bottom:
+                30px;
+
+        }
+
+
+
+        /* =====================================================
+           MOBILE
+        ====================================================== */
+
+        @media(max-width:700px) {
+
+
+            .hero {
+
+                padding-top:
+                    35px;
+
+            }
+
+
+            h1 {
+
+                font-size:
+                    clamp(
+                        4.5rem,
+                        20vw,
+                        7rem
+                    );
+
+            }
+
+
+            .dudu-grid {
+
+                grid-template-columns:
+                    1fr;
+
+            }
+
+
+            .dudu-photo {
+
+                height:
+                    auto;
+
+                max-height:
+                    500px;
+
+            }
+
+
+            .sorry-bubble::before {
+
+                left:
+                    50%;
+
+                top:
+                    -14px;
+
+                transform:
+                    translateX(-50%)
+                    rotate(45deg);
+
+                border-left:
+                    0;
+
+                border-bottom:
+                    0;
+
+                border-top:
+                    1px solid
+                    rgba(255,255,255,.9);
+
+                border-left:
+                    1px solid
+                    rgba(255,255,255,.9);
+
+            }
+
+
+            .player {
+
+                grid-template-columns:
+                    1fr;
+
+                text-align:
+                    center;
+
+            }
+
+
+            .cover {
+
+                margin:
+                    auto;
+
+                width:
+                    155px;
+
+            }
+
+
+            .letter {
+
+                padding:
+                    35px 24px;
+
+            }
+
+
+            .letter p {
+
+                font-size:
+                    .98rem;
+
+                line-height:
+                    1.9;
+
+            }
+
+
+            .letter h2 {
+
+                font-size:
+                    3rem;
+
+            }
+
+
+            .song {
+
+                grid-template-columns:
+                    28px 1fr 28px;
+
+            }
+
+        }
+
+
+
+        /* =====================================================
+           REDUCE ANIMATION FOR ACCESSIBILITY
+        ====================================================== */
+
+        @media(prefers-reduced-motion: reduce) {
+
+            *,
+            *::before,
+            *::after {
+
+                animation-duration:
+                    0.01ms !important;
+
+                animation-iteration-count:
+                    1 !important;
+
+                scroll-behavior:
+                    auto !important;
+
+            }
+
+        }
+
+
+    </style>
+
+</head>
+
+
+
+<body>
+
+
+    <!-- =====================================================
+         GLOWING BACKGROUND ORBS
+    ====================================================== -->
+
+    <div class="glow-orb orb-one"></div>
+
+    <div class="glow-orb orb-two"></div>
+
+    <div class="glow-orb orb-three"></div>
+
+
+
+    <!-- =====================================================
+         FLOATING HEARTS
+    ====================================================== -->
+
+    <div id="hearts"></div>
+
+
+
+    <main class="wrap">
+
+
+        <!-- =================================================
+             HERO
+        ================================================== -->
+
+        <section class="hero">
+
+            <div>
+
+
+                <div class="badge">
+
+                    a little message from your lablab ♡
+
+                </div>
+
+
+
+                <h1>
+
+                    I'm Sorry,
+
+                    <span>
+                        Lablab
+                    </span>
+
+                </h1>
+
+
+
+                <p class="hero-text">
+
+                    I made this little website just for you.
+
+                    I know saying sorry isn't enough,
+                    but I hope this shows how genuinely
+
+                    <strong>
+                        sorry I am.
+                    </strong>
+
+                    💜
+
+                </p>
+
+
+
+                <!-- DUDU IMAGE 1 -->
+
+                <img
+                    src="1.jpg"
+                    class="dudu-mini"
+                    alt="Dudu"
+                >
+
+
+
+                <a
+                    href="#dudu"
+                    class="scroll"
+                >
+
+                    scroll down
+
+                    <span class="mouse"></span>
+
+                </a>
+
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================================
+             DUDU SECTION
+        ================================================== -->
+
+        <section id="dudu">
+
+
+            <div class="card dudu-card">
+
+
+                <h2 class="dudu-title">
+
+                    Sorry po Talaga Lablab 🥺💜
+
+                </h2>
+
+
+
+                <div class="dudu-grid">
+
+
+                    <!-- DUDU IMAGE -->
+
+                    <div>
+
+
+                        <img
+                            src="1.jpg"
+                            class="dudu-photo"
+                            alt="Dudu saying sorry"
+                        >
+
+
+                        <div class="dudu-caption">
+
+                            "sorry po lablab..." 🥺
+
+                        </div>
+
+
+                    </div>
+
+
+
+                    <!-- DUDU MESSAGE -->
+
+                    <div class="sorry-bubble">
+
+
+                        <div class="emoji">
+
+                            🥺🌷
+
+                        </div>
+
+
+
+                        <h3>
+
+                            I'm Sorry
+
+                        </h3>
+
+
+
+                        <p>
+
+                            Please don't be sad anymore,
+                            lablab.
+
+                            Your Dudu is here to say sorry
+                            and give you the biggest hug. 💜
+
+                        </p>
+
+
+
+                        <p>
+
+                            <strong>
+
+                                One more chance? 🥺
+
+                            </strong>
+
+                        </p>
+
+
+                    </div>
+
+
+                </div>
+
+
+            </div>
+
+
+        </section>
+
+
+
+        <!-- =================================================
+             MUSIC PLAYER
+        ================================================== -->
+
+        <section id="music">
+
+
+            <div class="card player">
+
+
+                <!-- COVER -->
+
+                <div class="cover">
+
+
+                    <small>
+
+                        PAROKYA NI EDGAR
+
+                    </small>
+
+
+                </div>
+
+
+
+                <div>
+
+
+                    <div class="now">
+
+                        now playing ♡
+
+                    </div>
+
+
+
+                    <div
+                        class="track-title"
+                        id="trackTitle"
+                    >
+
+                        Sorry
+
+                    </div>
+
+
+
+                    <div
+                        class="artist"
+                        id="artist"
+                    >
+
+                        Parokya Ni Edgar
+
+                    </div>
+
+
+
+                    <!-- AUDIO -->
+
+                    <audio
+                        id="audio"
+                        preload="metadata"
+                    >
+
+                        <source
+                            src="sorry.mp3"
+                            type="audio/mpeg"
+                        >
+
+                    </audio>
+
+
+
+                    <!-- PROGRESS -->
+
+                    <div
+                        class="progress"
+                        id="progress"
+                    >
+
+                        <div
+                            class="progress-bar"
+                            id="progressBar"
+                        ></div>
+
+                    </div>
+
+
+
+                    <div class="times">
+
+                        <span id="current">
+
+                            0:00
+
+                        </span>
+
+
+                        <span id="duration">
+
+                            0:00
+
+                        </span>
+
+                    </div>
+
+
+
+                    <!-- CONTROLS -->
+
+                    <div class="controls">
+
+
+                        <button
+                            class="control"
+                            id="prev"
+                            title="Previous"
+                        >
+
+                            ↶
+
+                        </button>
+
+
+
+                        <button
+                            class="control play"
+                            id="play"
+                            title="Play"
+                        >
+
+                            ▶
+
+                        </button>
+
+
+
+                        <button
+                            class="control"
+                            id="next"
+                            title="Next"
+                        >
+
+                            ↷
+
+                        </button>
+
+
+                    </div>
+
+
+
+                    <!-- PLAYLIST -->
+
+                    <div class="playlist">
+
+
+                        <div class="playlist-label">
+
+                            playlist for you ♡
+
+                        </div>
+
+
+
+                        <button
+                            class="song active"
+                            data-index="0"
+                        >
+
+                            <span class="song-num">
+
+                                1
+
+                            </span>
+
+
+                            <span>
+
+                                Sorry —
+                                Parokya Ni Edgar
+
+                            </span>
+
+
+                            <span class="song-heart">
+
+                                ♥
+
+                            </span>
+
+                        </button>
+
+
+                    </div>
+
+
+                </div>
+
+
+            </div>
+
+
+        </section>
+
+
+
+        <!-- =================================================
+             💌 APOLOGY LETTER
+        ================================================== -->
+
+        <section>
+
+
+            <div class="letter-wrapper">
+
+
+                <article class="letter card">
+
+
+                    <h2>
+
+                        💌 To my dearest Lablab, ♡
+
+                    </h2>
+
+
+
+                    <p>
+
+
+                        Sorry, lablab, sa mga nasabi ko at sa mga
+                        ginawa ko. Nagkulang ako sa pag-iisip at
+                        kumilos ako nang bara-bara, hindi ko naisip
+                        na masasaktan ka pala sa mga sinabi at
+                        ginawa ko. I even made you cry, and honestly,
+                        malaking red flag ‘yon para sa akin bilang
+                        boyfriend mo. Ako dapat ‘yung nagpo-protect
+                        sa’yo at hindi hinahayaan na masaktan ka,
+                        lalo na dahil sa akin, pero ako pa mismo
+                        ‘yung naging dahilan kung bakit ka umiyak.
+                        I'm really, really sorry, lablab. 😔
+
+
+                        <br>
+                        <br>
+
+
+                        Pasensya na kung sorry lang muna ang kaya
+                        kong gawin ngayon, pero gusto kong malaman
+                        mo na kung nandiyan lang ako sa harap mo,
+                        gusto kitang yakapin nang mahigpit, halikan
+                        sa cheeks, lips, at forehead, at lambingin
+                        nang sobra-sobra hanggang maramdaman mong
+                        sincere talaga ako sa paghingi ng tawad.
+
+                        I know na hindi mababawi ng sorry lahat
+                        ng sakit na naidulot ko, pero sana kahit
+                        kaunti, mabawasan nito ‘yung bigat na
+                        nararamdaman mo.
+
+
+                        <br>
+                        <br>
+
+
+                        Sana mapatawad mo ako, lablab.
+
+                        Sobrang naa-appreciate ko lahat ng efforts
+                        mo para sa akin. Nakikita ko naman kung
+                        gaano mo sinusubukan at kung paano mo
+                        binibigay ang best mo para sa relationship
+                        natin.
+
+                        Sadyang nabulag lang talaga ako ng
+                        pagiging selfish ko. Iniisip ko na kapag
+                        nagsabi ako ng “I love you,” dapat lagi mo
+                        rin akong sabihan ng “I love you,” at hindi
+                        ko napansin na hindi naman ibig sabihin na
+                        kapag hindi mo agad nasabi, hindi mo na
+                        ako mahal.
+
+                        Mali ako doon, at I'm sorry dahil naging
+                        selfish ako.
+
+
+                        <br>
+                        <br>
+
+
+                        I’m sorry, lablab, sa lahat.
+
+                        Sana itong maliit na ginawa ko para sa’yo
+                        ay kahit papaano makatulong na maibsan o
+                        mabawasan ‘yung sakit na naidulot ko.
+
+                        Hindi ko man maibalik agad ang lahat sa
+                        dati, gusto kong ipakita sa’yo na willing
+                        akong matuto, magbago, at maging mas
+                        mabuting boyfriend para sa’yo.
+
+
+                        <br>
+                        <br>
+
+
+                        Sorry, lablab ko.
+
+                        I love you so, so much.
+
+                        I always love you—
+
+                        <strong>
+                            to infinity and beyond. ❤️
+                        </strong>
+
+
+                    </p>
+
+
+
+                    <div class="signature">
+
+                        I love you, always. ♡
+
+                    </div>
+
+
+                </article>
+
+
+            </div>
+
+
+        </section>
+
+
+
+        <!-- =================================================
+             SECOND DUDU IMAGE
+        ================================================== -->
+
+        <section>
+
+
+            <div class="card dudu-card">
+
+
+                <h2 class="dudu-title">
+
+                    One last sorry... 🥺
+
+                </h2>
+
+
+
+                <div class="second-dudu">
+
+
+                    <img
+                        src="2.jpg"
+                        alt="Dudu holding a sorry sign"
+                    >
+
+
+
+                    <div class="dudu-caption">
+
+                        "Please forgive me, lablab." 🌷💜
+
+                    </div>
+
+
+                </div>
+
+
+            </div>
+
+
+        </section>
+
+
+
+        <!-- =================================================
+             ENDING
+        ================================================== -->
+
+        <section class="ending">
+
+
+            <div class="big-heart">
+
+                ♥
+
+            </div>
+
+
+
+            <h3>
+
+                Can I have a hug?
+
+            </h3>
+
+
+
+            <p>
+
+                And maybe a chance to make it up to you? ♡
+
+            </p>
+
+
+
+            <p>
+
+                I love you forever and always,
+                Lablab. 💜
+
+            </p>
+
+
+        </section>
+
+
+
+        <footer>
+
+            made with love, regret,
+            and a very big heart ♡
+
+        </footer>
+
+
+    </main>
+
+
+
+    <!-- =====================================================
+         JAVASCRIPT
+    ====================================================== -->
+
+    <script>
+
+
+        /* =================================================
+           AUDIO
+        ================================================== */
+
+        const audio =
+            document.getElementById("audio");
+
+
+        const playButton =
+            document.getElementById("play");
+
+
+        const progress =
+            document.getElementById("progress");
+
+
+        const progressBar =
+            document.getElementById("progressBar");
+
+
+        const current =
+            document.getElementById("current");
+
+
+        const duration =
+            document.getElementById("duration");
+
+
+
+        /* =================================================
+           PLAY / PAUSE
+        ================================================== */
+
+        playButton.addEventListener(
+            "click",
+            function () {
+
+
+                if (audio.paused) {
+
+
+                    audio
+                        .play()
+                        .then(function () {
+
+                            playButton.textContent =
+                                "Ⅱ";
+
+                        })
+                        .catch(function () {
+
+                            alert(
+                                "Please make sure sorry.mp3 is in the same folder as index.html."
+                            );
+
+                        });
+
+
+                } else {
+
+
+                    audio.pause();
+
+
+                    playButton.textContent =
+                        "▶";
+
+
+                }
+
+            }
+        );
+
+
+
+        /* =================================================
+           AUDIO LOADED
+        ================================================== */
+
+        audio.addEventListener(
+            "loadedmetadata",
+            function () {
+
+                duration.textContent =
+                    formatTime(
+                        audio.duration
+                    );
+
+            }
+        );
+
+
+
+        /* =================================================
+           AUDIO PROGRESS
+        ================================================== */
+
+        audio.addEventListener(
+            "timeupdate",
+            function () {
+
+
+                current.textContent =
+                    formatTime(
+                        audio.currentTime
+                    );
+
+
+                let percentage =
+                    0;
+
+
+                if (audio.duration) {
+
+                    percentage =
+                        (
+                            audio.currentTime /
+                            audio.duration
+                        ) * 100;
+
+                }
+
+
+                progressBar.style.width =
+                    percentage + "%";
+
+
+            }
+        );
+
+
+
+        /* =================================================
+           SONG END
+        ================================================== */
+
+        audio.addEventListener(
+            "ended",
+            function () {
+
+                playButton.textContent =
+                    "▶";
+
+                progressBar.style.width =
+                    "0%";
+
+            }
+        );
+
+
+
+        /* =================================================
+           PROGRESS CLICK
+        ================================================== */
+
+        progress.addEventListener(
+            "click",
+            function (event) {
+
+
+                if (!audio.duration) {
+
+                    return;
+
+                }
+
+
+                const rect =
+                    progress.getBoundingClientRect();
+
+
+                const percentage =
+                    (
+                        event.clientX -
+                        rect.left
+                    )
+                    /
+                    rect.width;
+
+
+                audio.currentTime =
+                    percentage *
+                    audio.duration;
+
+
+            }
+        );
+
+
+
+        /* =================================================
+           FORMAT TIME
+        ================================================== */
+
+        function formatTime(seconds) {
+
+
+            if (!Number.isFinite(seconds)) {
+
+                return "0:00";
+
+            }
+
+
+            const minutes =
+                Math.floor(
+                    seconds / 60
+                );
+
+
+            const secondsPart =
+                Math.floor(
+                    seconds % 60
+                )
+                .toString()
+                .padStart(
+                    2,
+                    "0"
+                );
+
+
+            return (
+                minutes +
+                ":" +
+                secondsPart
+            );
+
+        }
+
+
+
+        /* =================================================
+           FLOATING HEARTS
+        ================================================== */
+
+        const hearts =
+            document.getElementById(
+                "hearts"
+            );
+
+
+        function createHeart() {
+
+
+            const heart =
+                document.createElement(
+                    "div"
+                );
+
+
+            heart.className =
+                "heart";
+
+
+            const heartTypes = [
+                "♡",
+                "♥",
+                "💜",
+                "♡",
+                "♥"
+            ];
+
+
+            heart.textContent =
+                heartTypes[
+                    Math.floor(
+                        Math.random() *
+                        heartTypes.length
+                    )
+                ];
+
+
+            heart.style.left =
+                Math.random() *
+                100 +
+                "vw";
+
+
+            heart.style.fontSize =
+                (
+                    12 +
+                    Math.random() * 22
+                ) +
+                "px";
+
+
+            heart.style.animationDuration =
+                (
+                    7 +
+                    Math.random() * 7
+                ) +
+                "s";
+
+
+            heart.style.animationDelay =
+                (
+                    Math.random() * 1
+                ) +
+                "s";
+
+
+            hearts.appendChild(
+                heart
+            );
+
+
+            setTimeout(
+                function () {
+
+                    heart.remove();
+
+                },
+                16000
+            );
+
+        }
+
+
+
+        /* =================================================
+           INITIAL HEARTS
+        ================================================== */
+
+        for (
+            let i = 0;
+            i < 12;
+            i++
+        ) {
+
+            setTimeout(
+                createHeart,
+                i * 300
+            );
+
+        }
+
+
+
+        /* =================================================
+           CONTINUOUS HEARTS
+        ================================================== */
+
+        setInterval(
+            createHeart,
+            850
+        );
+
+
+    </script>
+
+
+</body>
+
+</html>
